@@ -6,12 +6,16 @@ petite tâche, et ne pas lancer d'agents pour rien.
 
 ## Installation
 
-Il faut [Node.js](https://nodejs.org) 18 ou plus. Décompresse le zip, ouvre un
-terminal dans le dossier `model-router`, puis :
+Il faut [Node.js](https://nodejs.org) 18 ou plus. Dans un terminal :
 
 ```
+git clone https://github.com/hadrienschiff-ship-it/claude-model-router
+cd claude-model-router
 node install.js
 ```
+
+Sans git : bouton **Code** puis **Download ZIP**, décompresse, et lance
+`node install.js` dans le dossier.
 
 Ouvre ensuite une nouvelle session Claude Code.
 
